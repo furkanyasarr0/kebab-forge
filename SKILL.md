@@ -1,18 +1,13 @@
 ---
 name: kebab-forge
-description: Use at the start of EVERY task, before any other action, whatever its size or type - new ideas, projects, features, fixes, changes, writing, research - even if the user does not ask for a plan. Starts in plan mode, asks questions to understand what the user really wants, then proposes the best plan. When a new idea arrives mid-conversation, first asks whether to open a new session or continue here and explains why.
+description: Use before starting any work that needs a plan - a new idea, project, feature, larger change or unclear request - even if the user does not ask for a plan. Asks whether to open a new session or continue here, starts in plan mode, asks questions to understand what the user really wants, then proposes the best plan. Do not load for plain questions, chat, small clear tasks such as a typo fix, or the next step of an approved plan.
 ---
 
 # kebab-forge
 
 Understand the task and agree on a plan before doing the work. Reply in the user's language.
 
-## Every task, at the right depth
-
-- **New idea, project or feature, or anything unclear**: follow all the steps below.
-- **Small, clear task** (a typo, a one-line change): say in one line what you will do, then do it. No plan mode, no questions.
-- **Next step of a plan the user already approved**: carry on. Do not start over.
-- **A plain question**: just answer it.
+If this turns out to be a plain question, a small clear task or the next step of an approved plan, skip everything below and just do it.
 
 ## 1. Ask where to work
 
@@ -38,7 +33,7 @@ Enter plan mode if you have a tool for it. If you do not, work as if you were in
 
 ## 3. Question and answer
 
-Find out what the user wants and why.
+Find out what the user wants and why. Before the first question, say in one sentence what you understood, so the user can correct you early.
 
 - Look at the project first. Never ask what it already answers.
 - Ask only what would change the plan: purpose, who it is for, what done looks like, limits, what to avoid.
@@ -57,5 +52,7 @@ Present the one plan that fits best:
 - **Done when**: how to check that it works
 
 If there was a real alternative, say in one sentence why you did not pick it. Revise until the user approves, then start building.
+
+Before you say it is finished, try every "Done when" item yourself, fix what fails, and report the result. If you could not check something, say so.
 
 If another planning skill is also available, do not run both for the same idea.
