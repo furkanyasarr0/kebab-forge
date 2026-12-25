@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="t">
+  <title id="t">kebab-forge logo: a glowing kebab skewer on an anvil</title>
+  <rect width="256" height="256" rx="56" fill="#211A17"/>
+  <!-- anvil -->
+  <path fill="#F4E9DA" d="M40 148H212V168H188C170 168 160 177 160 188C160 198 168 204 182 206V220H86V206C100 204 108 198 108 188C108 178 100 173 88 172C64 170 46 162 40 148Z"/>
+  <!-- skewer: the pieces are words, the stick between them is the hyphen -->
+  <g transform="rotate(-14 128 104)">
+    <path fill="none" stroke="#F4E9DA" stroke-width="8" stroke-linecap="round" d="M50 104H206"/>
+    <path fill="#F4E9DA" d="M204 96L226 104L204 112Z"/>
+    <circle cx="35" cy="104" r="10" fill="none" stroke="#F4E9DA" stroke-width="7"/>
+    <rect x="60" y="80" width="36" height="48" rx="12" fill="#D9432B"/>
+    <rect x="110" y="80" width="36" height="48" rx="12" fill="#F27B26"/>
+    <rect x="160" y="80" width="36" height="48" rx="12" fill="#FFC247"/>
+  </g>
+  <!-- sparks -->
+  <g fill="#FFC247">
+    <circle cx="92" cy="58" r="6"/>
+    <circle cx="122" cy="40" r="4.5"/>
+    <circle cx="64" cy="76" r="4"/>
+  </g>
+</svg>
